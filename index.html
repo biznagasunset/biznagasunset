@@ -1,78 +1,133 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Biznaga Sunset · Picnic al atardecer en la playa de Málaga</title>
-<meta name="description" content="Picnic al atardecer en la playa de El Palo, Málaga: vino, productos típicos malagueños y sesión de fotos. Para celebrar o para vivir Málaga.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sunset Picnic Málaga · Picnic al atardecer en la playa de Málaga</title>
+    <meta name="description"
+        content="Picnic al atardecer en la playa de El Palo, Málaga, con productos típicos y sesión de fotos. Una de las mejores experiencias locales en Málaga: plan romántico, aniversarios, cumpleaños, pedidas y despedidas de soltero. Regala una experiencia única.">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<header class="top">
-  <div class="brand">Biznaga <em>Sunset</em></div>
-  <div class="lang"><button data-setlang="es" class="active">ES</button><button data-setlang="en">EN</button></div>
-</header>
-
-<section class="hero">
-  <p class="kicker" data-i18n="kicker">Playa de El Palo · Málaga</p>
-  <h1 data-i18n="heroTitle">El atardecer más malagueño, sobre la arena y con tu gente</h1>
-  <p class="lead" data-i18n="heroText">Llegas a la playa y todo está listo: mantas, velas, música, vino de Málaga y una tabla con lo mejor de nuestra tierra. Mientras el sol cae sobre el Mediterráneo, nuestro fotógrafo captura el momento para que te lleves el recuerdo.</p>
-  <p class="lead small" data-i18n="heroText2">Ideal si visitas Málaga o si tienes algo que celebrar: cumpleaños, aniversarios, pedidas de mano, despedidas de soltero/a o simplemente una tarde diferente.</p>
-  <ul class="perks">
-    <li data-i18n="pk1">🌅 Atardecer frente al mar</li><li data-i18n="pk2">🍷 Sabores de Málaga</li><li data-i18n="pk3">📸 Fotógrafo incluido</li><li data-i18n="pk4">✨ Nosotros lo montamos todo</li>
-  </ul>
-  <a href="#reserva" class="btn" data-i18n="heroBtn">Elige tu picnic</a>
-</section>
-
-<main id="reserva" class="wrap">
-  <section class="card">
-    <h2><span class="num">1</span> <span data-i18n="s1">Elige tu experiencia</span></h2>
-
-    <label class="option check"><input type="radio" name="pack" value="standard" data-price="35" checked>
-      <img class="thumb" src="img/picnic.jpg" alt="Picnic Standard"><div><div class="opt-head"><strong>Picnic Standard</strong><span class="price">35 € <small data-i18n="pp">/ persona</small></span></div>
-      <ul class="incl"><li data-i18n="wine">Vino de Málaga</li><li data-i18n="board">Tabla degustación Málaga</li><li data-i18n="dStd">Decoración: mantas, velas y música</li><li data-i18n="photo">Sesión de fotos: 10 fotografías digitales + 1 impresa formato polaroid</li></ul></div></label>
-
-    <label class="option check"><input type="radio" name="pack" value="love" data-price="45">
-      <img class="thumb" src="img/romantico.jpg" alt="Picnic Love"><div><div class="opt-head"><strong>Picnic Love</strong><span class="price">45 € <small data-i18n="pp">/ persona</small></span></div>
-      <ul class="incl"><li data-i18n="wine">Vino de Málaga</li><li data-i18n="board">Tabla degustación Málaga</li><li data-i18n="cava">Vino espumoso de Málaga tipo cava</li><li data-i18n="heart">Palmera corazón</li><li data-i18n="dLove">Decoración: mantas, velas, flores, globos y música</li><li data-i18n="photo">Sesión de fotos: 10 fotografías digitales + 1 impresa formato polaroid</li></ul></div></label>
-
-    <label class="option check"><input type="radio" name="pack" value="celebration" data-price="45">
-      <img class="thumb" src="img/celebracion.jpg" alt="Picnic Celebration"><div><div class="opt-head"><strong>Picnic Celebration</strong><span class="price">45 € <small data-i18n="pp">/ persona</small></span></div>
-      <ul class="incl"><li data-i18n="wine">Vino de Málaga</li><li data-i18n="board">Tabla degustación Málaga</li><li data-i18n="mosc">Vino dulce moscatel</li><li data-i18n="sweet">Dulce típico de Málaga (Loca y Palmera)</li><li data-i18n="dCel">Decoración: mantas, velas, velas de tarta, globos y música</li><li data-i18n="photo">Sesión de fotos: 10 fotografías digitales + 1 impresa formato polaroid</li></ul></div></label>
-
-    <label class="option check"><input type="radio" name="pack" value="art" data-price="45">
-      <img class="thumb" src="img/art.jpg" alt="Picnic Art"><div><div class="opt-head"><strong>Picnic Art</strong><span class="price">45 € <small data-i18n="pp">/ persona</small></span></div>
-      <ul class="incl"><li data-i18n="wine">Vino de Málaga</li><li data-i18n="board">Tabla degustación Málaga</li><li data-i18n="dStd">Decoración: mantas, velas y música</li><li data-i18n="paint">Pack de pintura y lienzo</li><li data-i18n="photo">Sesión de fotos: 10 fotografías digitales + 1 impresa formato polaroid</li></ul></div></label>
-
-    <p class="note" data-i18n="rules">Vino: 1 botella cada 2 personas · Tabla: 1 cada 2-3 personas · Sesión de fotos: por grupo · Resto: por persona.</p>
-  </section>
-
-  <section class="card">
-    <h2><span class="num">2</span> <span data-i18n="s2">Personas, fecha y hora</span></h2>
-    <div class="row">
-      <label><span data-i18n="people">Personas</span><select id="people"></select></label>
-      <label><span data-i18n="date">Fecha</span><select id="date"></select></label>
-      <label><span data-i18n="time">Hora</span><select id="time"></select></label>
-    </div>
-  </section>
-
-  <form id="form" class="card">
-    <h2><span class="num">3</span> <span data-i18n="sum">Resumen de tu reserva</span></h2>
-    <div id="summary"></div>
-    <div class="total"><span>Total</span><strong id="total">0 €</strong></div>
-    <p class="pay" data-i18n="pay">💶 Pago en efectivo o Bizum el mismo día de la experiencia. Ahora no se cobra nada.</p>
-    <div class="row">
-      <label><span data-i18n="name">Nombre</span><input id="name" required></label>
-      <label><span>Email</span><input id="email" type="email" required></label>
-    </div>
-    <label><span data-i18n="notes">Ocasión o petición (opcional)</span><textarea id="notes" rows="2" data-i18n-ph="notesPh" placeholder="Cumpleaños, pedida de mano, alergias…"></textarea></label>
-    <button class="btn full" type="submit" data-i18n="book">Reservar</button>
-    <p id="msg" class="msg"></p>
-  </form>
-</main>
-<footer>Biznaga Sunset · Playa de El Palo, Málaga · <a href="mailto:biznagasunset@gmail.com">biznagasunset@gmail.com</a></footer>
-<script src="script.js"></script>
+    <nav><a class="logo" href="#">Sunset Picnic</a>
+        <div class="lang"><a class="on" href="index.html">ES</a><a class="" href="en.html">EN</a></div>
+    </nav>
+    <header class="hero"><img src="img/hero.jpg" alt="Sunset Picnic">
+        <div class="wrap"><span class="eyebrow">Playa de El Palo · Málaga</span>
+            <h1>Un picnic al <em>atardecer</em></h1>
+            <p>El sol se esconde en el Mediterráneo, una copa de vino de Málaga en la mano y sabores locales. Una experiencia única en la costa del sol.</p><!-- Pon aquí tu enlace de reserva en href -->
+            <a class="btn" href="https://cal.com/biznagasunset/biznaga-sunset-experience?overlayCalendar=true">Reserva ya</a>
+        </div>
+    </header>
+    <section>
+        <div class="wrap intro"><span class="eyebrow">La experiencia</span>
+            <h2>Hay momentos que se viven, y otros que se recuerdan para siempre.</h2>
+            <p>Preparamos para ti un rincón mágico frente al mar en la playa con mantita, luces cálidas
+                y música suave. Tú solo tienes que llegar, sentarte y dejar que el cielo se tiña de naranja.</p>
+            <p>Si visitas Málaga y buscas experiencias locales auténticas, este es el plan perfecto para vivir la ciudad
+                como un malagueño: vino de Málaga, productos típicos y el mejor atardecer de la Costa del Sol. Y si
+                tienes algo que celebrar, es la experiencia romántica ideal para un aniversario, una pedida, un
+                cumpleaños o una despedida de soltero o soltera original. También un regalo original para quien quieras.</p>
+            <p>Ya sea tu primera vez en Málaga o quieras celebrar algo único, es la forma más especial de vivir la
+                ciudad. Y como los momentos bonitos merecen quedarse, incluye una sesión de fotos para guardar el
+                recuerdo.</p>
+            <div class="tags">
+                <span>Viajeros</span><span>Aniversarios</span><span>Pedidas</span><span>Cumpleaños</span><span>Despedidas</span>
+            </div>
+        </div>
+    </section>
+    <section style="padding-top:0">
+        <div class="wrap">
+            <div class="main">
+                <div class="pic"><img src="img/picnic.jpg" alt="Sunset Picnic"></div>
+                <div class="txt"><span class="eyebrow">Experiencia principal</span>
+                    <h3>Sunset Picnic</h3>
+                    <div class="price">35€ <small>por persona *</small></div>
+                    <ul class="inc">
+                        <li>Botella de vino de Málaga (a elegir blanco o tinto)</li>
+                        <li>Tabla degustación de productos típicos de Málaga: Salsichón, Queso, Almendras, Aceitunas y Regañas</li>
+                        <li>Decoración con mantita, luces y música</li>
+                        <li>Sesión de fotografía profesional: 10 fotos digitales + 1 foto impresa tamaño polaroid.</li>
+                    </ul>
+                    <div><a class="btn" href="https://cal.com/biznagasunset/biznaga-sunset-experience?overlayCalendar=true">Reserva ya</a></div>
+                    <p>* 1 Botella de vino para 2 personas. 1 Tabla para 2 o 3 personas. 1 Sesión de fotos por reserva.</p>
+   
+                </div>
+            </div>
+        </div>
+    </section>
+    <section style="padding-top:0">
+        <div class="wrap">
+            <div class="head"><span class="eyebrow">Extras opcionales</span>
+                <h2>Hazlo aún más tuyo</h2>
+                <p>Elige los que quieras y convierte tu picnic en una celebración: una sorpresa romántica, un
+                    aniversario, una pedida de mano, un cumpleaños en la playa o una despedida de soltera o soltero
+                    diferente en Málaga.</p>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <div class="pic"><img src="img/love.jpg" alt="Love"></div>
+                    <div class="body">
+                        <h3>Love</h3>
+                        <div class="p">+10€ · por persona</div>
+                        <p class="d">Celebra una ocasión especial: un aniversario, una pedida.</p>
+                        <ul class="inc">
+                            <li>Botella de vino espumoso de Málaga (tipo cava)</li>
+                            <li>Detalle: Rosa con tarjeta y mensaje personalizado</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="pic"><img src="img/celebration.jpg" alt="Celebration"></div>
+                    <div class="body">
+                        <h3>Celebration</h3>
+                        <div class="p">+10€ · por persona</div>
+                        <p class="d">Perfecto para cumpleaños y despedidas.</p>
+                        <ul class="inc">
+                            <li>Vino dulce de Málaga</li>
+                            <li>Dulces de Málaga: palmeras y locas</li>
+                            <li>Velitas de cumpleaños</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="pic"><img src="img/art.jpg" alt="Art"></div>
+                    <div class="body">
+                        <h3>Art</h3>
+                        <div class="p">+10€ · por persona</div>
+                        <p class="d">Una actividad diferente: llévate un recuerdo único pintando el atardecer.</p>
+                        <ul class="inc">
+                            <li>Lienzo con paisaje de playa</li>
+                            <li>Pinturas</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+            
+        </div>
+         </section>
+    <section style="padding-top:0">
+        <div class="wrap photo">
+            <div class="pic"><img src="img/photo.jpg" alt="Tu momento, en fotos"></div>
+            <div><span class="eyebrow">Incluido</span>
+                <h2>Tu momento, en fotos</h2>
+                <p>Mientras disfrutas, capturamos las risas, las miradas y la luz dorada del atardecer. Fotografías
+                    naturales y elegantes para que el recuerdo te acompañe siempre.</p>
+            </div>
+        </div>
+    </section>
+    <section class="book"><img src="img/hero.jpg" alt="">
+        <div class="wrap"><span class="eyebrow" style="color:#f2c9a0">Plazas limitadas</span>
+            <h2>Reserva ya tu atardecer</h2>
+            <p>Para ti o como regalo: regala una experiencia en Málaga que nunca olvidarán. Reserva tu experiencia en un
+                minuto.</p>
+                <p> El pago se realiza el mismo día de la experiencia, en efectivo o por Bizum.</p>
+            <div class="pay"><span>Efectivo</span><span>Bizum</span></div><a class="btn light" href="https://cal.com/biznagasunset/biznaga-sunset-experience?overlayCalendar=true">Reserva ya</a>
+        </div>
+    </section>
+    <footer>Sunset Picnic · Playa de El Palo, Málaga</footer>
 </body>
+
 </html>
