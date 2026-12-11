@@ -12,9 +12,9 @@ function u() {
     ];
 
     x.forEach(ex => {
-        const sub = n * 10;
+        const sub = n * 15;
         p += sub;
-        rows.push(`<div>${n} · Extra ${ex} (10€/p) = ${sub}€</div>`);
+        rows.push(`<div>${n} · Extra ${ex} (15€/p) = ${sub}€</div>`);
     });
 
     d.innerHTML = rows.join('');
