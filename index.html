@@ -17,8 +17,10 @@
     <header class="hero"><img src="img/hero.jpg" alt="Sunset Picnic">
         <div class="wrap"><span class="eyebrow">Playa de El Palo · Málaga</span>
             <h1>Experiencia de Picnic al <em>atardecer</em></h1>
-            <p>El sol se esconde en el Mediterráneo, una copa de vino de Málaga en la mano y sabores locales. Una experiencia única en la Costa del Sol.</p>
-            <a class="btn" href="#calc">Reserva ya</a></div>
+            <p>El sol se esconde en el Mediterráneo, una copa de vino de Málaga en la mano y sabores locales. Una
+                experiencia única en la Costa del Sol.</p>
+            <a class="btn" href="#calc">Reserva ya</a>
+        </div>
         </div>
     </header>
     <section>
@@ -45,15 +47,14 @@
                 <div class="pic"><img src="img/picnic.jpg" alt="Sunset Picnic"></div>
                 <div class="txt"><span class="eyebrow">Experiencia principal</span>
                     <h3>Sunset Picnic</h3>
-                    <div class="price">35€ <small>por persona *</small></div>
+                    <div class="price">30€ <small>por persona *</small></div>
                     <ul class="inc">
                         <li>Botella de vino de Málaga (a elegir blanco o tinto)</li>
                         <li>Degustación de productos locales (Andalucía)</li>
                         <li>Decoración con mantita, luces y música</li>
-                        <li>Sesión de fotos profesional: 15 fotografías digitales + 1 foto impresa formato polaroid.</li>
                     </ul>
                     <div><a class="btn" href="#calc">Reserva ya</a></div>
-                    <p>* 1 Botella para 2 personas. 1 Sesión fotos por reserva.</p>
+                    <p>* 1 Botella para 2 personas.</p>
                 </div>
             </div>
         </div>
@@ -65,6 +66,7 @@
                 <p>Elige los que quieras y convierte tu picnic en una celebración: una sorpresa romántica, un
                     aniversario, una pedida de mano, un cumpleaños en la playa o una despedida de soltera o soltero
                     diferente en Málaga.</p>
+                    
             </div>
             <div class="grid">
                 <article class="card">
@@ -104,22 +106,27 @@
                         </ul>
                     </div>
                 </article>
+                <article class="card">
+                    <div class="pic"><img src="img/photo.jpg" alt="Photo"></div>
+                    <div class="body">
+                        <h3>Photo</h3>
+                        <div class="p">+20€ · por persona</div>
+                        <p class="d">Mientras disfrutas, capturamos las risas, las miradas y la luz dorada del
+                            atardecer. Fotografías
+                            naturales y elegantes para que el recuerdo te acompañe siempre.</p>
+                        <ul class="inc">
+                            <li>Sesión de fotos en la playa</li>
+                            <li>10 Fotografías profesionales en formato digital</li>
+                            <li>1 Fotografía impresa tamaño polaroid.</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
-    <section class="no-top">
-        <div class="wrap photo">
-            <div class="pic"><img src="img/photo.jpg" alt="Tu momento, en fotos"></div>
-            <div><span class="eyebrow">Incluido</span>
-                <h2>Tu momento, en fotos</h2>
-                <p>Mientras disfrutas, capturamos las risas, las miradas y la luz dorada del atardecer. Fotografías
-                    naturales y elegantes para que el recuerdo te acompañe siempre.</p>
-            </div>
-        </div>
-    </section>
-     <section class="hero"><img src="img/hero.jpg" alt="Sunset Picnic">
+    <section class="hero"><img src="img/hero.jpg" alt="Sunset Picnic">
         <div class="wrap"><span class="eyebrow">Playa de El Palo · Málaga</span>
-             <form class="calc" id="calc" action="https://cal.com/biznagasunset/biznaga-sunset-experience" method="get">
+            <form class="calc" id="calc" action="https://cal.com/biznagasunset/biznaga-sunset-experience" method="get">
                 <h3>Reserva:</h3>
                 <div class="row"><label>Personas<select id="np">
                             <option value="2">2 personas</option>
@@ -128,10 +135,11 @@
                             <option value="5">5 personas</option>
                             <option value="6">6 personas</option>
                         </select></label>
-                         
-                    <div class="ex"><span>Extras</span><label><input type="checkbox" value="Love"> Love
-                            <i>+15€/p</i></label><label><input type="checkbox" value="Celebration"> Celebration
-                            <i>+15€/p</i></label><label><input type="checkbox" value="Art"> Art <i>+15€/p</i></label>
+
+                    <div class="ex"><span>Extras</span><label><input type="checkbox" value="Love" data-price="15"> Love
+                            </label><label><input type="checkbox" value="Celebration" data-price="15"> Celebration
+                            </label><label><input type="checkbox" value="Art" data-price="15"> Art </label>
+                            <label><input type="checkbox" value="Photo" data-price="20"> Photo Session </label>
                     </div>
                 </div>
                 <div class="desglose" id="desglose"></div>
@@ -145,7 +153,7 @@
         </div>
     </section>
     <footer>Sunset Picnic · Playa de El Palo, Málaga</footer>
-   <script src="script.js" defer></script>
+    <script src="script.js" defer></script>
 </body>
 
 

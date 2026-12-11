@@ -45,15 +45,14 @@
                 <div class="pic"><img src="img/picnic.jpg" alt="Sunset Picnic"></div>
                 <div class="txt"><span class="eyebrow">Main experience</span>
                     <h3>Sunset Picnic</h3>
-                    <div class="price">35€ <small>per person *</small></div>
+                    <div class="price">30€ <small>per person *</small></div>
                     <ul class="inc">
                         <li>Bottle of Málaga wine (choice of white or red)</li>
                         <li>Tasting board of typical Málaga products</li>
                         <li>Decoration with blanket, lights, and music</li>
-                        <li>Professional photo session: 10 digital photographs + 1 printed polaroid-format photo.</li>
-                    </ul>
+                          </ul>
                     <div><a class="btn" href="#calc">Book now</a></div>
-                    <p>* 1 Bottle for each 2 people. 1 Photo session per booking.</p>
+                    <p>* 1 Bottle for 2 people.</p>
                 </div>
             </div>
         </div>
@@ -104,16 +103,21 @@
                         </ul>
                     </div>
                 </article>
-            </div>
-        </div>
-    </section>
-    <section class="no-top">
-        <div class="wrap photo">
-            <div class="pic"><img src="img/photo.jpg" alt="Your moment, in photos"></div>
-            <div><span class="eyebrow">Included</span>
-                <h2>Your moment, in photos</h2>
-                <p>While you enjoy, we capture the laughter, the glances, and the golden light of the sunset. Natural
+                <article class="card">
+                    <div class="pic"><img src="img/photo.jpg" alt="Photo"></div>
+                    <div class="body">
+                        <h3>Photo</h3>
+                        <div class="p">+20€ · por persona</div>
+                        <p class="d">While you enjoy, we capture the laughter, the glances, and the golden light of the sunset. Natural
                     and elegant photographs so that the memory stays with you forever.</p>
+                        <ul class="inc">
+                  
+                            <li>Professional photo session</li>
+                            <li>10 digital photographs</li>
+                            <li>1 printed polaroid-format photo</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
@@ -129,9 +133,10 @@
                             <option value="6">6 people</option>
                         </select></label>
                          
-                    <div class="ex"><span>Extras</span><label><input type="checkbox" value="Love"> Love
-                            <i>+15€/p</i></label><label><input type="checkbox" value="Celebration"> Celebration
-                            <i>+15€/p</i></label><label><input type="checkbox" value="Art"> Art <i>+15€/p</i></label>
+                    <div class="ex"><span>Extras</span><label><input type="checkbox" value="Love" data-price="15"> Love
+                            </label><label><input type="checkbox" value="Celebration" data-price="15"> Celebration
+                            </label><label><input type="checkbox" value="Art" data-price="15"> Art </label>
+                            <label><input type="checkbox" value="Photo" data-price="20"> Photo Session </label>
                     </div>
                 </div>
                 <div class="desglose" id="desglose"></div>

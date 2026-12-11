@@ -3,18 +3,25 @@ const d = document.getElementById('desglose');
 
 function u() {
     const n = +f.querySelector('#np').value;
-    const x = [...f.querySelectorAll('.ex input:checked')].map(i => i.value);
-    const base = n * 35;
+    const inputs = [...f.querySelectorAll('.ex input:checked')];
+    const x = inputs.map(i => i.value);
+    const basePrice = 30;
+    const base = n * basePrice;
     let p = base;
 
     const rows = [
-        `<div>${n} · Picnic Sunset (35€/p) = ${base}€</div>`
+        `<div>${n} · Picnic Sunset (${basePrice}€/p) = ${base}€</div>`
     ];
 
-    x.forEach(ex => {
-        const sub = n * 15;
+    inputs.forEach(i => {
+        const price = +i.dataset.price;
+        const sub = n * price;
+
         p += sub;
-        rows.push(`<div>${n} · Extra ${ex} (15€/p) = ${sub}€</div>`);
+
+        rows.push(
+            `<div>${n} · Extra ${i.value} (${price}€/p) = ${sub}€</div>`
+        );
     });
 
     d.innerHTML = rows.join('');
