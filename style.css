@@ -202,14 +202,14 @@ section.no-top {
 .hero-tags {
   justify-content: flex-start;
   max-width: 650px;
-  margin: 24px 0;
-  gap: 8px;
+  margin: 24px 0 34px;
+  gap: 10px 8px;
 }
 
 .hero-tags span {
   padding: 6px 13px;
-  border-color: rgba(255, 255, 255, 0.55);
-  background: rgba(20, 12, 8, 0.35);
+  border-color: rgba(255, 255, 255, 0.3);
+  background: var(--ink);
   color: #fff;
   font-size: 0.76rem;
 }
@@ -618,6 +618,11 @@ footer {
 
   .hero .wrap {
     padding-bottom: 48px;
+  }
+
+  .hero-tags {
+    margin-bottom: 42px;
+    gap: 10px;
   }
 
   .calc {
