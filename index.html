@@ -16,8 +16,16 @@
     </nav>
     <header class="hero"><img src="img/hero.jpeg" alt="Sunset Picnic">
         <div class="wrap"><span class="eyebrow">Playa de El Palo · Málaga</span>
-            <h1><em>Atardecer</em>, Fotografía y Picnic Local </h1>
-            <p>El sol se esconde en el Mediterráneo, inmortaliza este recuerdo único en fotografías y disfruta de un picnic con vino y productos locales frente al mar.</p>
+            <h1>Picnic al <em>Atardecer</em></h1>
+            <p>Una experiencia especial en la Costa del Sol.</p>
+            <div class="tags hero-tags" aria-label="Incluye">
+                <span>Vino</span>
+                <span>Productos Locales</span>
+                <span>Sesión de fotos</span>
+                <span>Pinturas</span>
+                <span>Celebraciones</span>
+                <span>Detalle romántico</span>
+            </div>
             <a class="btn" href="#calc">Reserva ya</a>
         </div>
         </div>
@@ -33,8 +41,7 @@
                 cumpleaños o una despedida de soltero o soltera. También puedes regalar una experiencia especial a quien
                 más quieres.</p>
             <p>Ya sea tu primera vez en Málaga o quieras celebrar algo único, es la forma más especial de vivir la
-                ciudad. Y como los momentos bonitos merecen quedarse, incluye una sesión de fotos para guardar el
-                recuerdo.</p>
+                ciudad. Si quieres guardar el recuerdo, puedes añadir una sesión de fotos profesional a tu reserva.</p>
             <div class="tags">
                 <span>Viajeros</span><span>Aniversarios</span><span>Pedidas</span><span>Cumpleaños</span><span>Despedidas</span>
             </div>
@@ -43,14 +50,13 @@
     <section class="no-top">
         <div class="wrap">
             <div class="main">
-                <div class="pic"><img src="img/picnic.png" alt="Sunset Picnic"></div>
+                <div class="pic"><img src="img/hero.jpeg" alt="Sunset Picnic"></div>
                 <div class="txt"><span class="eyebrow">Experiencia principal</span>
-                    <h3>Sunset Photo and Picnic</h3>
-                    <div class="price">45€ <small>por persona *</small></div>
+                    <h3>Picnic</h3>
+                    <div class="price">25€ <small>por persona *</small></div>
                     <ul class="inc">
-                         <li>Sesión de fotos profesional: 10 fotografías digitales + 1 Fotografía impresa formato polaroid</li>
                         <li>Botella de vino de Málaga (a elegir blanco o tinto)</li>
-                        <li>Degustación de productos locales (Andalucía)</li>
+                        <li>Degustación de productos locales (Andalucía): Salsichón, Queso, Regañas, Aceitunas y Almendras</li>
                         <li>Decoración con mantita, luces y música</li>
                     </ul>
                     <div><a class="btn" href="#calc">Reserva ya</a></div>
@@ -99,13 +105,41 @@
                     <div class="body">
                         <h3>Art</h3>
                         <div class="p">+15€ · por persona</div>
-                        <p class="d">Una actividad diferente: llévate un recuerdo único pintando el atardecer.</p>
+                        <p class="d">Una actividad diferente: llévate un recuerdo único pintando el mar.</p>
                         <ul class="inc">
-                            <li>Lienzo con paisaje de playa</li>
+                            <li>Lienzo</li>
                             <li>Pinturas</li>
                         </ul>
                     </div>
                 </article>
+            </div>
+        </div>
+    </section>
+    <section class="photo-section">
+        <div class="wrap photo">
+            <div class="photo-gallery">
+                <div class="photo-carousel" aria-label="Galería de la sesión de fotos">
+                    <div class="photo-stage">
+                        <img class="photo-slide is-active" src="img/photo.png" alt="Sesión de fotos de pareja al atardecer">
+                    </div>
+                    <div class="photo-controls">
+                        <button class="photo-arrow" type="button" data-carousel-prev aria-label="Foto anterior" title="Foto anterior">&#8249;</button>
+                        <div class="photo-indicators" aria-label="Elegir foto"></div>
+                        <button class="photo-arrow" type="button" data-carousel-next aria-label="Foto siguiente" title="Foto siguiente">&#8250;</button>
+                    </div>
+                </div>
+            </div>
+            <div class="photo-copy">
+                <span class="eyebrow">Un recuerdo para siempre</span>
+                <h2>Photo Session</h2>
+                <p class="photo-description">La luz dorada del atardecer, el mar de fondo y vosotros en el centro. Disfrutad el momento mientras una fotógrafa captura vuestra historia para que podáis volver a ella una y otra vez.</p>
+                <div class="price">45€ <small>por sesión</small></div>
+                <ul class="inc">
+                    <li>Sesión de fotos profesional</li>
+                    <li>10 fotografías digitales</li>
+                    <li>1 fotografía impresa tamaño Polaroid</li>
+                </ul>
+                <a class="btn" href="#calc">Añadir a mi reserva</a>
             </div>
         </div>
     </section>
@@ -124,11 +158,13 @@
                     <div class="ex"><span>Extras</span><label><input type="checkbox" value="Love" data-price="15"> Love
                             </label><label><input type="checkbox" value="Celebration" data-price="15"> Celebration
                             </label><label><input type="checkbox" value="Art" data-price="15"> Art </label>
+                            <label><input type="checkbox" value="Photo Session" data-price="45" data-unit="session"> Photo session
+                        </label>
                     </div>
                 </div>
                 <div class="desglose" id="desglose"></div>
                 <div class="sum">
-                    <div><small>Total</small><b id="tot">70€</b></div><button class="btn" type="submit">Reservar fecha y
+                    <div><small>Total</small><b id="tot">50€</b></div><button class="btn" type="submit">Reservar fecha y
                         hora</button>
                 </div><input type="hidden" name="persons"><input type="hidden" name="extras"><input type="hidden"
                     name="price">

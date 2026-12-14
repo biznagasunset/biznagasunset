@@ -16,8 +16,16 @@
     </nav>
     <header class="hero"><img src="img/hero.jpeg" alt="Sunset Picnic">
         <div class="wrap"><span class="eyebrow">El Palo Beach · Málaga</span>
-            <h1><em>Sunset</em>, Photography and Local Picnic</h1>
-            <p>The sun hides in the Mediterranean, a glass of Málaga wine in hand and local flavors. A unique experience on the Costa del Sol.</p>
+            <h1><em>Sunset</em> Picnic</h1>
+            <p>A special experience in Costa del Sol.</p>
+            <div class="tags hero-tags" aria-label="What's included">
+                <span>Wine</span>
+                <span>Local products</span>
+                <span>Photo session</span>
+                <span>Painting</span>
+                <span>Celebrations</span>
+                <span>Romantic details</span>
+            </div>
             <a class="btn" href="#calc">Book now</a></div>
         </div>
     </header>
@@ -32,8 +40,7 @@
                 birthday, or a bachelor or bachelorette party. You can also gift a special experience to whomever
                 you love most.</p>
             <p>Whether it is your first time in Málaga or you want to celebrate something unique, it is the most special way to live the
-                city. And because beautiful moments deserve to stay, it includes a photo session to keep the
-                memory.</p>
+                city. Add a professional photo session to your booking if you want to keep the memory.</p>
             <div class="tags">
                 <span>Travelers</span><span>Anniversaries</span><span>Proposals</span><span>Birthdays</span><span>Parties</span>
             </div>
@@ -42,16 +49,15 @@
     <section class="no-top">
         <div class="wrap">
             <div class="main">
-                <div class="pic"><img src="img/picnic.png" alt="Sunset Picnic"></div>
+                <div class="pic"><img src="img/hero.jpeg" alt="Sunset Picnic"></div>
                 <div class="txt"><span class="eyebrow">Main experience</span>
-                    <h3>Sunset Photo + Picnic</h3>
-                    <div class="price">45€ <small>per person *</small></div>
+                    <h3>Sunset Picnic</h3>
+                    <div class="price">25€ <small>per person *</small></div>
                     <ul class="inc">
-                        <li>Professional photo session: 10 digital photos + 1 printed photo (polaroid format)</li>
                         <li>Bottle of Málaga wine (choice of white or red)</li>
-                        <li>Tasting board of typical Málaga products</li>
-                        <li>Decoration with blanket, lights, and music</li>
-                          </ul>
+                        <li>Tasting board of typical Málaga products: Salsichón, Cheese, Regañas, Olives and Fried Almonds</li>
+                                                <li>Decoration with blanket, lights, and music</li>
+                                        </ul>
                     <div><a class="btn" href="#calc">Book now</a></div>
                     <p>* 1 Bottle for 2 people.</p>
                 </div>
@@ -107,6 +113,34 @@
             </div>
         </div>
     </section>
+    <section class="photo-section">
+        <div class="wrap photo">
+            <div class="photo-gallery">
+                <div class="photo-carousel" aria-label="Photo session gallery">
+                    <div class="photo-stage">
+                        <img class="photo-slide is-active" src="img/photo.png" alt="Couple's sunset photo session">
+                    </div>
+                    <div class="photo-controls">
+                        <button class="photo-arrow" type="button" data-carousel-prev aria-label="Previous photo" title="Previous photo">&#8249;</button>
+                        <div class="photo-indicators" aria-label="Choose a photo"></div>
+                        <button class="photo-arrow" type="button" data-carousel-next aria-label="Next photo" title="Next photo">&#8250;</button>
+                    </div>
+                </div>
+            </div>
+            <div class="photo-copy">
+                <span class="eyebrow">A memory to keep</span>
+                <h2>Photo Session</h2>
+                <p class="photo-description">Golden sunset light, the sea as your backdrop, and the two of you at the heart of it. Enjoy the moment while a professional photographer captures your story, ready to revisit whenever you like.</p>
+                <div class="price">45€ <small>per session</small></div>
+                <ul class="inc">
+                    <li>Professional photo session</li>
+                    <li>10 digital photos</li>
+                    <li>1 printed Polaroid-size photo</li>
+                </ul>
+                <a class="btn" href="#calc">Add to my booking</a>
+            </div>
+        </div>
+    </section>
      <section class="hero"><img src="img/hero.jpeg" alt="Sunset Picnic">
         <div class="wrap"><span class="eyebrow">El Palo Beach · Málaga</span>
              <form class="calc" id="calc" action="https://cal.com/biznagasunset/biznaga-sunset-experience" method="get">
@@ -119,14 +153,16 @@
                             <option value="6">6 people</option>
                         </select></label>
                          
-                    <div class="ex"><span>Extras</span><label><input type="checkbox" value="Love" data-price="15"> Love
+                        <div class="ex"><span>Extras</span><label><input type="checkbox" value="Love" data-price="15"> Love
                             </label><label><input type="checkbox" value="Celebration" data-price="15"> Celebration
                             </label><label><input type="checkbox" value="Art" data-price="15"> Art </label>
+                        <label><input type="checkbox" value="Photo Session" data-price="45" data-unit="session"> Photo
+                            Session</label>
                     </div>
                 </div>
                 <div class="desglose" id="desglose"></div>
                 <div class="sum">
-                    <div><small>Total</small><b id="tot">70€</b></div><button class="btn" type="submit">Book date and
+                    <div><small>Total</small><b id="tot">50€</b></div><button class="btn" type="submit">Book date and
                         time</button>
                 </div><input type="hidden" name="persons"><input type="hidden" name="extras"><input type="hidden"
                     name="price">
