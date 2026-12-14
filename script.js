@@ -5,7 +5,7 @@ function u() {
     const n = +f.querySelector('#np').value;
     const inputs = [...f.querySelectorAll('.ex input:checked')];
     const x = inputs.map(i => i.value);
-    const basePrice = 30;
+    const basePrice = 45;
     const base = n * basePrice;
     let p = base;
 
